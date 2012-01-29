@@ -51,6 +51,11 @@ It is simple to get everything up and running.
 Versions
 --------
 
+###v2.0.1
+* Added a 3.3V connection to the center 2x5 header.
+* PCB production dates 01-2012
+
+
 ###v2.0
 
 This version changed to the MAX31855 thermocouple chip. Other changes included:
@@ -114,6 +119,4 @@ Purchase
 TODO
 ----
 
-*	Do not route LED through level shifter
-*	Add 3.3V connection to center 2x5 header
 *	Move reset button further from tc connector

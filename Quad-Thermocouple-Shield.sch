@@ -7754,6 +7754,7 @@ http://www.ladyada.net/library/pcb/eaglelibrary.html</description>
 <part name="S1" library="SparkFun" deviceset="SWITCH-MOMENTARY-2" device="SMD" value="Reset"/>
 <part name="GND6" library="supply1" deviceset="GND" device=""/>
 <part name="R3" library="resistor" deviceset="R-US_" device="R0603" value="10K"/>
+<part name="+5V5" library="supply1" deviceset="+3V3" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -7810,6 +7811,7 @@ http://www.ladyada.net/library/pcb/eaglelibrary.html</description>
 <instance part="S1" gate="G$1" x="226.06" y="86.36"/>
 <instance part="GND6" gate="1" x="233.68" y="78.74"/>
 <instance part="R3" gate="G$1" x="254" y="127" rot="R270"/>
+<instance part="+5V5" gate="G$1" x="347.98" y="129.54" rot="R270"/>
 </instances>
 <busses>
 </busses>
@@ -7892,12 +7894,8 @@ http://www.ladyada.net/library/pcb/eaglelibrary.html</description>
 <segment>
 <wire x1="325.12" y1="127" x2="330.2" y2="127" width="0.1524" layer="91"/>
 <wire x1="330.2" y1="127" x2="330.2" y2="121.92" width="0.1524" layer="91"/>
-<wire x1="325.12" y1="129.54" x2="330.2" y2="129.54" width="0.1524" layer="91"/>
-<wire x1="330.2" y1="129.54" x2="330.2" y2="127" width="0.1524" layer="91"/>
-<junction x="330.2" y="127"/>
 <pinref part="JP1" gate="G$1" pin="10"/>
 <pinref part="GND2" gate="1" pin="GND"/>
-<pinref part="JP1" gate="G$1" pin="8"/>
 </segment>
 <segment>
 <wire x1="271.78" y1="91.44" x2="271.78" y2="88.9" width="0.1524" layer="91"/>
@@ -8271,6 +8269,11 @@ http://www.ladyada.net/library/pcb/eaglelibrary.html</description>
 <pinref part="U1" gate="G$1" pin="VCCA"/>
 <pinref part="+5V7" gate="G$1" pin="+3V3"/>
 <pinref part="R3" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<pinref part="JP1" gate="G$1" pin="8"/>
+<pinref part="+5V5" gate="G$1" pin="+3V3"/>
+<wire x1="325.12" y1="129.54" x2="345.44" y2="129.54" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="_CS1" class="0">
