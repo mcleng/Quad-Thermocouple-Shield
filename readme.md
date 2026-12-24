@@ -1,14 +1,24 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img alt="McLaughlin Engineering" src="images/logo-light.svg" width="320">
+</picture>
+
+> **Archived.** This project is no longer maintained or sold. The files stay here for reference. See [mclaughlin.engineering](https://mclaughlin.engineering) for current work.
+
 Quad Thermocouple Shield
 ==========================
 
 This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
 
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a>
 	
-Designed By:
+Designed by McLaughlin Engineering.
 
-*	Ryan McLaughlin <ryan@ryanjmclaughlin.com>
 
+![Earlier MAX6675 version of the shield, stacked on an Arduino](images/board.jpg)
+
+*Earlier MAX6675 version of the shield, stacked on an Arduino*
+
+![Board layout](Quad-Thermocouple-Shield.png)
 
 Summary
 -------
@@ -44,19 +54,19 @@ It is simple to get everything up and running.
 
 1.	Install a set of shield headers or shield stacking headers to the board
 2.	(Optional) Cut solder jumpers if you need to connect the MAX31855 to different pins but adding jumpers between center header and shield pins.
-3.	Connect a K-Type [Thermocouple](http://en.wikipedia.org/wiki/Thermocouple Thermocouple)
-4.	Load one of the samples from the [[MAX31855 Arduino Library]] and you should see temperature information in the serial console.
+3.	Connect a K-Type [Thermocouple](https://en.wikipedia.org/wiki/Thermocouple)
+4.	Load one of the samples from the [MAX31855 Arduino Library](https://github.com/mcleng/MAX31855_Library) and you should see temperature information in the serial console.
 
 
 Versions
 --------
 
-###v2.0.1
+### v2.0.1
 * Added a 3.3V connection to the center 2x5 header.
 * PCB production dates 01-2012
 
 
-###v2.0
+### v2.0
 
 This version changed to the MAX31855 thermocouple chip. Other changes included:
 
@@ -71,7 +81,7 @@ This version changed to the MAX31855 thermocouple chip. Other changes included:
 * Updated prototyping holes to fall on same 0.1" grid as Arduino headers
 * PCB production dates 09-2011
 
-####Board Specs
+#### Board Specs
 * Dimensions: Arduino Shield
 * Chip: MAX31855 (4), TXB0106
 * Voltage: 5V, 3.3V
@@ -79,25 +89,25 @@ This version changed to the MAX31855 thermocouple chip. Other changes included:
 * Fixturing: Matching holes to Arduino
 
 
-###Version 1.3
+### Version 1.3
 
 This version made some minor changes based on some feedback of the original version.  The changes included:
 
 * Addition of solder jumpers to allow for disconnection of shield header traces
 * The solder mask was not updated on this board and still shows V1.2, however the board is V1.3
 
-####Board Specs
+#### Board Specs
 * Dimensions: Arduino Shield
 * Chip: 1, 2, or 4 MAX6675
 * Header: 2 - 1x6 0.1" Pitch, 2 - 1x8 0.1" Pitch
 * Fixturing: Three Corner Holes
 
 
-###Version 1.2
+### Version 1.2
 
 This board is adapted from the Quad Thermocouple Interface and made to be in a shield format.  It is designed to be able to use 1-4 MAX6675 chips to interface to thermocouples.  One end of the board is left open with 0.1" pitch holes for prototyping space.  Unfortunately due the the height of the thermocouple connectors the shields must be the top shield.
 
-####Board Specs
+#### Board Specs
 * Dimensions: Arduino Shield
 * Chip: 1, 2, or 4 MAX6675
 * Header: 2 - 1x6 0.1" Pitch, 2 - 1x8 0.1" Pitch
@@ -107,13 +117,7 @@ This board is adapted from the Quad Thermocouple Interface and made to be in a s
 Software
 --------
 
-See [[MAX31855 Arduino Library]] for code examples.
-
-
-Purchase
---------
-
-[store.ryanjmclaughlin.com](http://store.ryanjmclaughlin.com) 
+See [MAX31855 Arduino Library](https://github.com/mcleng/MAX31855_Library) for code examples.
 
 
 TODO
